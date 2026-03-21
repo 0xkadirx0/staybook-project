@@ -151,6 +151,21 @@ Each team member’s work is documented inside the `responsibilities/` folder us
 
 ---
 
+## Screenshots
+
+### Rooms Page
+![Rooms Page](screenshots/rooms-page.jpeg)
+
+### API Documentation
+![API Documentation](screenshots/api-docs.jpeg)
+
+### My Bookings
+![My Bookings](screenshots/my-bookings.jpeg)
+
+### AI Recommendation
+![AI Recommendation](screenshots/ai-recommendation.jpeg)
+
+
 ## 🎯 Conclusion
 
 StayBook demonstrates a complete full-stack application integrating frontend, backend APIs, and a simple AI recommendation system. The project solves a real-world booking problem while showcasing modern web development practices.
